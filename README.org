@@ -1,0 +1,2 @@
+* NSB Anki decks
+Note: these are written in emacs org format, use the org-anki plugin to export to anki

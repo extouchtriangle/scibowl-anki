@@ -1,0 +1,159 @@
+#+ANKI_DECK: sTARBUCKs
+#+STARTUP: hidedrawers
+#+OPTIONS: ^:{}
+# Chapter 1: Matter and Minerals
+** Five criteria for being a mineral:
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703313
+:END:
+1. Mineral must {{c1::occur naturally::...}}
+2. Mineral must be {{c2::generally inorganic::...}}
+3. Mineral must be a {{c3::solid::...}}
+4. Mineral must have an orderly {{c4::crystalline structure::...}}
+5. Mineral must have a definite {{c5::chemical composition::...}}
+** A rock is a {{c1::solid::...}} mass of {{c2::mineral::...}} or {{c2::mineral::...}}-like matter that occurs {{c3::naturally::...}} as part of our planet.
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703310
+:END:
+** The appearance or quality of {{c1::light::...}} reflected from the surface of a mineral is known as {{c2::luster::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703306
+:END:
+** Minerals with {{c1::metallic luster::...}} have the appearance of a metal
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703303
+:END:
+** Minerals with {{c1::submetallic luster::...}} have the appearance of a tarnished metal
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703300
+:END:
+** Minerals with {{c1::vitreous luster::...}} have the appearance of glass
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703297
+:END:
+** Color is the {{c1::most::least/most}} conspicuous but the {{c1::least::least/most}} useful diagnostic property for minerals
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703294
+:END:
+** {{c1::streak::...}} is the {{c2::color::...}} of a mineral in {{c3::powdered::...}} form
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703290
+:END:
+** Streak plate has Mohs hardness of {{c1::6.5::number}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703287
+:END:
+** Minerals w/ metallic luster have a {{c2::dense/dark::...}} streak, materials with nonmetallic luster have {{c2::light::...}} streak
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703285
+:END:
+** Crystal habits
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703282
+:END:
+- Magnetite crystals are sometimes {{c1::octahedrons::shape}}
+- Garnet crystals are often {{c2::dodecahedrons::shape}}
+- Halite and fluorite tend to grow as {{c3::cubes::shape}} or near-{{c3::cubes::shape}}
+** Mohs hardness of {{c1::talc::mineral}} is {{c2::1::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703280
+:END:
+** Mohs hardness of {{c1::gypsum::mineral}} is {{c2::2::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703277
+:END:
+** Mohs hardness of {{c1::calcite::mineral}} is {{c2::3::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703275
+:END:
+** Mohs hardness of {{c1::fluorite::mineral}} is {{c2::4::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703272
+:END:
+** Mohs hardness of {{c1::apatite::mineral}} is {{c2::5::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703270
+:END:
+** Mohs hardness of {{c1::orthoclase::mineral}} is {{c2::6::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703268
+:END:
+** Mohs hardness of {{c1::quartz::mineral}} is {{c2::7::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703266
+:END:
+** Mohs hardness of {{c1::topaz::mineral}} is {{c2::8::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703264
+:END:
+** Mohs hardness of {{c1::corundum::mineral}} is {{c2::9::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703261
+:END:
+** Mohs hardness of {{c1::diamond::mineral}} is {{c2::10::hardness}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703259
+:END:
+** {{c1::Cleavage::property of minerals}} occurs when {{c2::some atomic bonds are weaker than others::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703257
+:END:
+** Types of {{c1::cleavage::property of minerals}}: {{c2::good, fair, poor::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703254
+:END:
+** Possible numbers of cleavage planes: {{c1::1/2/3/4/6::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703252
+:END:
+** Types of fracture: {{c1::irregular::...}}, {{c1::conchoidal::...}}, {{c1::splintery::...}}, {{c1::fibrous::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703249
+:END:
+** A transparent piece of {{c1::calcite::...}} exhibits {{c2::birefringence::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502703239
+:END:
+** Only eight elements form most {{c1::rock::...}}-forming minerals: {{c2::O, Si, Al, Fe, Mg, Na, K, Ca::...}}.
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778502963711
+:END:
+** Over {{c1::800::...}} different minerals form the {{c2::silicates::...}}, composing over {{c3::90::...}}% of Earth's crust.
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778503066909
+:END:
+** Fundamental building block of all silicates: {{c1::silicon-oxygen::...}} tetrahedron
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778503125160
+:END:
+** Silicate structure of {{c1::olivine group::...}}: {{c2::single tetrahedra::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215625
+:END:
+** Silicate structure of {{c1::pyroxene group::...}}: {{c2::single chains::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215624
+:END:
+** Silicate structure of {{c1::amphibole group::...}}: {{c2::double chains::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215622
+:END:
+** Silicate structure of {{c1::micas::...}}: {{c2::sheets::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215621
+:END:
+** Silicate structure of {{c1::feldspars::...}}: {{c2::3D networks::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215620
+:END:
+** Orthoclase is {{c1::potassium::metal}} {{c2::aluminum::metal}} {{c3::silicate::...}} ({{c4::KAlSi_{3}O_{8}::chemical formula}}) and is {{c5::felsic::type of mineral}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215618
+:END:
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215617
+:END:
+** Plagioclase is {{c1::calcium/sodium::metal}} {{c2::aluminum::metal}} {{c3::silicate::...}} ({{c4::(Ca,Na)AlSi_{3}O_{8}::chemical formula}}) and is {{c5::felsic::type of mineral}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778537215614
+:END:

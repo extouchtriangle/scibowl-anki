@@ -1,0 +1,80 @@
+#+ANKI_DECK: Clayden::27
+* {{c1::Disulfide::...}} and {{c2::sulfuryl chloride::...}} give {{c3::sulfenyl chloride::...}} through {{c4::sulfonium salt::...}} intermediate
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814730
+:END:
+
+* Sulfenyl chloride is a good {{c1::soft::...}} {{c2::electrophile::...}} towards alkenes
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814729
+:END:
+
+* TsCl + {{c1::zinc::...}} = {{c2::sulfenate:...}} ion which is a good {{c3::soft::...}} {{c4::nucleophile::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814727
+:END:
+
+* Sulfides, sulfoxides, and sulfones stabilize {{c1::anions::...}}.
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814726
+:END:
+
+* Sulfone-stabilized carbanions are analogous to {{c1::enolates::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814725
+:END:
+
+* {{c1::Cyclic::...}} thioacetals are the most stable to hydrolysis, most reactive to alkylation, and the most easily made
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814724
+:END:
+
+* Thioacetals: {{c1::carbonyl::...}} + {{c2::thiol::...}} + {{c3::Lewis acid::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814723
+:END:
+
+* Dithiane formation turns carbon {{c1::electrophiles::...}} into carbon {{c1::nucleophiles:...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814722
+:END:
+
+* Dithianes are {{c1::more::more/less}} stable than acetals
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814721
+:END:
+
+* Dithianes are hydrolyzed into {{c1::carbonyls}} using {{c2::Hg (II)::...}} or {{c2::MCPBA/NaIO$_4$::...}} (turning sulfide into {{c2::sulfone::...}})
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814720
+:END:
+
+* Dithiane groups are removed completely using {{c1::Raney nickel::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814719
+:END:
+
+* {{c1::Sulfonium ylids::...}} react with {{c2::carbonyl::...}} compounds to create {{c3::epoxides::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814718
+:END:
+* If there is a {{c1::conjugating::...}} group bonded to the sulfonium ylide carbanion, the ylide is {{c2::stabilized::}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814716
+:END:
+
+* Stabilized ylids prefer {{c1::conjugate::...}} addition, unstabilized ylids prefer {{c1::direct::...}} addition
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814715
+:END:
+
+* All {{c1::sulfoxonium::...}} ylids prefer attacking alkene in {{c2::alpha-unsaturated carbonyls}} ({{c3::conjugate::...}} addition)
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814713
+:END:
+
+* {{c1::Swern oxidation::...}}:: turns {{c2::alcohols::...}} into {{c2::aldehydes::...}} using {{c3::DMSO::...}} and {{c3::oxalyl chloride::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780449814712
+:END:
+*

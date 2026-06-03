@@ -150,10 +150,16 @@
 :PROPERTIES:
 :ANKI_NOTE_ID: 1778537215618
 :END:
-:PROPERTIES:
-:ANKI_NOTE_ID: 1778537215617
-:END:
 ** Plagioclase is {{c1::calcium/sodium::metal}} {{c2::aluminum::metal}} {{c3::silicate::...}} ({{c4::(Ca,Na)AlSi_{3}O_{8}::chemical formula}}) and is {{c5::felsic::type of mineral}}
 :PROPERTIES:
 :ANKI_NOTE_ID: 1778537215614
+:END:
+# BEGIN Chapter 2
+** Compaction and cementation of sediment is known as {{c1::lithification::process}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778557389318
+:END:
+** Igneous rocks formed on surface are {{c1::extrusive::...}}, those formed at depth are {{c1::intrusive::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1778557389315
 :END:

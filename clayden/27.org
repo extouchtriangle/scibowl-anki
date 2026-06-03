@@ -9,7 +9,7 @@
 :ANKI_NOTE_ID: 1780449814729
 :END:
 
-* TsCl + {{c1::zinc::...}} = {{c2::sulfenate:...}} ion which is a good {{c3::soft::...}} {{c4::nucleophile::...}}
+* TsCl + {{c1::zinc::...}} = {{c2::sulfenate::...}} ion which is a good {{c3::soft::...}} {{c4::nucleophile::...}}
 :PROPERTIES:
 :ANKI_NOTE_ID: 1780449814727
 :END:
@@ -34,7 +34,7 @@
 :ANKI_NOTE_ID: 1780449814723
 :END:
 
-* Dithiane formation turns carbon {{c1::electrophiles::...}} into carbon {{c1::nucleophiles:...}}
+* Dithiane formation turns carbon {{c1::electrophiles::...}} into carbon {{c1::nucleophiles::...}}
 :PROPERTIES:
 :ANKI_NOTE_ID: 1780449814722
 :END:
@@ -68,13 +68,44 @@
 :ANKI_NOTE_ID: 1780449814715
 :END:
 
-* All {{c1::sulfoxonium::...}} ylids prefer attacking alkene in {{c2::alpha-unsaturated carbonyls}} ({{c3::conjugate::...}} addition)
+* All {{c1::sulfoxonium::...}} ylids prefer attacking alkene in {{c2::alpha-unsaturated carbonyls::...}} ({{c3::conjugate::...}} addition)
 :PROPERTIES:
 :ANKI_NOTE_ID: 1780449814713
 :END:
 
-* {{c1::Swern oxidation::...}}:: turns {{c2::alcohols::...}} into {{c2::aldehydes::...}} using {{c3::DMSO::...}} and {{c3::oxalyl chloride::...}}
+* {{c1::Swern oxidation::...}} turns {{c2::alcohols::...}} into {{c2::aldehydes::...}} using {{c3::DMSO::...}} and {{c3::oxalyl chloride::...}}
 :PROPERTIES:
 :ANKI_NOTE_ID: 1780449814712
 :END:
-*
+* Silicon is best attacked by {{c1::hard nucleophiles::...}} like {{c1::TBAF (tetrabutylammonium fluoride)::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780450410911
+:END:
+* '{{c1::SN2::...}}' pathway has a {{c2::pentacovalent::...}} intermediate and is usually much {{c3::faster::...}} than {{c4::SN1::...}} pathway
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780450599336
+:END:
+* A {{c1::hexamethyldisiloxane::...}} is formed when TMS groups are removed from compounds using {{c2::OH-::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780450868461
+:END:
+* {{c1::Silyl ethers::...}} are good protecting groups for {{c2::alcohols::...}}.
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780450953537
+:END:
+* The {{c1::Peterson elimation::...}} occurs when a {{c2::alcohol::...}} and {{c2::silyl::...}} group are {{c2::geminal::...}}, in the presence of a {{c2::hard nucleophile::...}} and an {{c3::acid::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780451254987
+:END:
+* {{c1::Silanes::...}} are used to protect {{c2::terminal alkynes::...}} from {{c3::deprotonation::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780451624113
+:END:
+* {{c1::Silicon::...}} stabilizes the {{c2::beta::...}} carbon in silylated {{c3::alkenes::...}}
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780454616762
+:END:
+* {{c1::Aryl silanes::...}} undergo substitution at the {{c2::ipso::...}} position
+:PROPERTIES:
+:ANKI_NOTE_ID: 1780457272588
+:END:
